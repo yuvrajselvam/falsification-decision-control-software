@@ -1,6 +1,6 @@
 # Falsification_decision_control_software
 
-All pre-study material related to the master thesis project 'Falsification of safety critical decision and control software' during spring 2026. Instructions on how to use the different folders below. 
+All pre-study material related to the MSc projects on falsification during spring 2027. Instructions on how to use the different folders below. 
 
 ## prestudy
 
